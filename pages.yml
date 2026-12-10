@@ -19,3 +19,6 @@ content:
           - name: director
             label: Diretor (slug)
             type: string
+          - name: Thumb  
+            label: Miniatura (Opcional)
+            type: string
