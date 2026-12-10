@@ -1,35 +1,177 @@
 {
   "videos": [
-    { "id": "1226708222", "brand": "McDonald's", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-01.webp" },
-    { "id": "1228562721", "brand": "BIS", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-02.webp" },
-    { "id": "951206599",  "brand": "KitKat", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-03.webp" },
-    { "id": "1228563134", "brand": "BIS", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-11.webp" },
-    { "id": "1229244984", "brand": "Guaraná", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-13.webp" },
-    { "id": "951206509",  "brand": "Cobasi", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-04.webp" },
-    { "id": "953718810",  "brand": "Toyota", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-05.webp" },
-    { "id": "955961149",  "brand": "Toyota", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-06.webp" },
-    { "id": "951206549",  "brand": "Havaianas", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-12.webp" },
-    { "id": "951206647",  "brand": "Ampara Animal", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-09.webp" },
-    { "id": "1229250084", "brand": "Disney", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-14.webp" },
-    { "id": "1064109149", "brand": "GRANADA", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-08.webp" },
-    { "id": "951206473",  "brand": "CCXP", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-10.webp" },
-    { "id": "1075350120", "brand": "GRANADA", "director": "andre-chitas", "Thumb": "images/andre-chitas/imagem-07.webp" },
-    
-    { "id": "1220816532", "brand": "FTP", "director": "goncalo-xz", "Thumb": "images/goncalo-xz/imagem-13.webp" },
-    { "id": "1220821289", "brand": "Prof Jam", "director": "goncalo-xz", "Thumb": "images/goncalo-xz/imagem-14.webp" },
-    { "id": "1231972605", "brand": "Realm", "director": "goncalo-xz", "Thumb": "images/goncalo-xz/imagem-a.webp" },
-    { "id": "1220828316", "brand": "Conan Osíris", "director": "goncalo-xz", "Thumb": "images/goncalo-xz/imagem-17.webp" },
-    { "id": "1231970301", "brand": "SlowJ", "director": "goncalo-xz", "Thumb": "images/goncalo-xz/imagem-b.webp" },
-    { "id": "1229158772", "brand": "Mizzy Miles", "director": "goncalo-xz", "Thumb": "images/goncalo-xz/imagem-15.webp" },
-    { "id": "1220835706", "brand": "SlowJ", "director": "goncalo-xz", "Thumb": "images/goncalo-xz/imagem-18.webp" },
-    { "id": "1220831743", "brand": "Ghuettop", "director": "goncalo-xz", "Thumb": "images/goncalo-xz/imagem-16.webp" },
-    { "id": "1231970990", "brand": "Raissa", "director": "goncalo-xz", "Thumb": "images/goncalo-xz/imagem-c.webp" },
-    
-    { "id": "1242961944", "brand": "Memento Mori", "director": "francisco-ramalho" },
-    { "id": "1242930562", "brand": "Silly", "director": "francisco-ramalho" },
-    { "id": "1242942830", "brand": "Plutónio", "director": "francisco-ramalho" },
-    { "id": "1242946173", "brand": "D-A-M-A", "director": "francisco-ramalho" },
-    { "id": "1245274838", "brand": "Plutónio", "director": "francisco-ramalho" },
-    { "id": "1245274001", "brand": "Plutónio", "director": "francisco-ramalho" }
+    {
+      "id": "1226708222",
+      "brand": "McDonald's",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-01.webp"
+    },
+    {
+      "id": "1228562721",
+      "brand": "BIS",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-02.webp"
+    },
+    {
+      "id": "951206599",
+      "brand": "KitKat",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-03.webp"
+    },
+    {
+      "id": "1228563134",
+      "brand": "BIS",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-11.webp"
+    },
+    {
+      "id": "1229244984",
+      "brand": "Guaraná",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-13.webp"
+    },
+    {
+      "id": "951206509",
+      "brand": "Cobasi",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-04.webp"
+    },
+    {
+      "id": "953718810",
+      "brand": "Toyota",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-05.webp"
+    },
+    {
+      "id": "955961149",
+      "brand": "Toyota",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-06.webp"
+    },
+    {
+      "id": "951206549",
+      "brand": "Havaianas",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-12.webp"
+    },
+    {
+      "id": "951206647",
+      "brand": "Ampara Animal",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-09.webp"
+    },
+    {
+      "id": "1229250084",
+      "brand": "Disney",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-14.webp"
+    },
+    {
+      "id": "1064109149",
+      "brand": "GRANADA",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-08.webp"
+    },
+    {
+      "id": "951206473",
+      "brand": "CCXP",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-10.webp"
+    },
+    {
+      "id": "1075350120",
+      "brand": "GRANADA",
+      "director": "andre-chitas",
+      "Thumb": "/images/andre-chitas/imagem-07.webp"
+    },
+    {
+      "id": "1220816532",
+      "brand": "FTP",
+      "director": "goncalo-xz",
+      "Thumb": "/images/goncalo-xz/imagem-13.webp"
+    },
+    {
+      "id": "1220821289",
+      "brand": "Prof Jam",
+      "director": "goncalo-xz",
+      "Thumb": "/images/goncalo-xz/imagem-14.webp"
+    },
+    {
+      "id": "1231972605",
+      "brand": "Realm",
+      "director": "goncalo-xz",
+      "Thumb": "/images/goncalo-xz/imagem-a.webp"
+    },
+    {
+      "id": "1220828316",
+      "brand": "Conan Osíris",
+      "director": "goncalo-xz",
+      "Thumb": "/images/goncalo-xz/imagem-17.webp"
+    },
+    {
+      "id": "1231970301",
+      "brand": "SlowJ",
+      "director": "goncalo-xz",
+      "Thumb": "/images/goncalo-xz/imagem-b.webp"
+    },
+    {
+      "id": "1229158772",
+      "brand": "Mizzy Miles",
+      "director": "goncalo-xz",
+      "Thumb": "/images/goncalo-xz/imagem-15.webp"
+    },
+    {
+      "id": "1220835706",
+      "brand": "SlowJ",
+      "director": "goncalo-xz",
+      "Thumb": "/images/goncalo-xz/imagem-18.webp"
+    },
+    {
+      "id": "1220831743",
+      "brand": "Ghuettop",
+      "director": "goncalo-xz",
+      "Thumb": "/images/goncalo-xz/imagem-16.webp"
+    },
+    {
+      "id": "1231970990",
+      "brand": "Raissa",
+      "director": "goncalo-xz",
+      "Thumb": "/images/goncalo-xz/imagem-c.webp"
+    },
+    {
+      "id": "1242961944",
+      "brand": "Memento Mori",
+      "director": "francisco-ramalho"
+    },
+    {
+      "id": "1242930562",
+      "brand": "Silly",
+      "director": "francisco-ramalho"
+    },
+    {
+      "id": "1242942830",
+      "brand": "Plutónio",
+      "director": "francisco-ramalho"
+    },
+    {
+      "id": "1242946173",
+      "brand": "D-A-M-A",
+      "director": "francisco-ramalho"
+    },
+    {
+      "id": "1245274838",
+      "brand": "Plutónio",
+      "director": "francisco-ramalho"
+    },
+    {
+      "id": "1245274001",
+      "brand": "Plutónio",
+      "director": "francisco-ramalho"
+    },
+    {
+      "id": "127885379",
+      "brand": "Tomate",
+      "director": "francisco-ramalho"
+    }
   ]
 }
