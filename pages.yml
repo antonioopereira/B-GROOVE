@@ -1,0 +1,21 @@
+media: "images"
+content:
+  - name: videos
+    label: Vídeos
+    path: content/videos.json
+    type: file
+    fields:
+      - name: videos
+        label: Lista de Vídeos
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID do Vimeo
+            type: string
+          - name: brand
+            label: Marca
+            type: string
+          - name: director
+            label: Diretor (slug)
+            type: string
