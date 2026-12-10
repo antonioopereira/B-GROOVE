@@ -3,7 +3,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const directorNames = {
         "andre-chitas": "André Chitas",
         "goncalo-xz": "Gonçalo Xz",
-        "ines-monteiro": "Inês Monteiro",
         "francisco-ramalho": "Francisco Ramalho"
     };
 
@@ -18,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
         { id: "955961149",  brand: "Toyota", title: "Music", director: "andre-chitas" },
         { id: "951206549",  brand: "Havaianas", title: "Pegada", director: "andre-chitas" },
         { id: "951206647",  brand: "Ampara Animal", title: "Life Print", director: "andre-chitas" },
-        { id: "1229250084", brand: "Disney+", title: "Disney+", director: "andre-chitas" },
+        { id: "1229250084", brand: "Disney", title: "Disney+", director: "andre-chitas" },
         { id: "1064109149", brand: "GRANADA", title: "From the Heart", director: "andre-chitas" },
         { id: "951206473",  brand: "CCXP", title: "Worlds", director: "andre-chitas" },
         { id: "1075350120", brand: "GRANADA", title: "My Girl", director: "andre-chitas" },
@@ -29,14 +28,8 @@ document.addEventListener("DOMContentLoaded", () => {
         { id: "1231970301", brand: "SlowJ", title: "Champions-League", director: "goncalo-xz" },
         { id: "1229158772", brand: "Mizzy Miles", title: "Fim do Nada", director: "goncalo-xz" },
         { id: "1220835706", brand: "SlowJ", title: "Where u @", director: "goncalo-xz" },
-        { id: "1220831743", brand: "Guettop", title: "Ghuettop", director: "goncalo-xz" },
+        { id: "1220831743", brand: "Ghuettop", title: "Ghuettop", director: "goncalo-xz" },
         { id: "1231970990", brand: "Raissa", title: "Pensas em Mim", director: "goncalo-xz" },
-        { id: "1228567548", brand: "Mar", title: "Sem Carta", director: "ines-monteiro" },
-        { id: "1229123992", brand: "Mar", title: "Old Money", director: "ines-monteiro" },
-        { id: "1229125856", brand: "Mar", title: "Livro Aberto", director: "ines-monteiro" },
-        { id: "1229127014", brand: "Mar", title: "Graduada", director: "ines-monteiro" },
-        { id: "1229127593", brand: "Mar", title: "Old Money", director: "ines-monteiro" },
-        { id: "1229129641", brand: "Mar", title: "Atira-te a Mim", director: "ines-monteiro" },
         { id: "1242961944", brand: "Memento Mori", title: "", director: "francisco-ramalho" },
         { id: "1242930562", brand: "Silly", title: "", director: "francisco-ramalho" },
         { id: "1242942830", brand: "Plutónio", title: "", director: "francisco-ramalho" },
@@ -72,7 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
         clearInterval(autoPlayTimer); 
         autoPlayTimer = setInterval(() => {
             if (!isAnimating) updateHomeVideo(currentVideoIndex + 1);
-        }, 9000); 
+        }, 5000); 
     }
 
     function updateHomeVideo(index) {
@@ -100,7 +93,6 @@ document.addEventListener("DOMContentLoaded", () => {
             iframe.setAttribute("allow", "autoplay; fullscreen; picture-in-picture");
             menuBgVideo.appendChild(iframe);
 
-            // AQUI: Removemos o "Dir.<br>" e deixamos apenas o nome
             mainDirName.innerText = dirName;
             mainBrandName.innerText = video.brand;
 
@@ -120,7 +112,12 @@ document.addEventListener("DOMContentLoaded", () => {
             mainDirName.style.transform = "translateX(0)";
             mainBrandName.style.transform = "translateX(0)";
 
-            setTimeout(() => { isAnimating = false; }, 600);
+            setTimeout(() => { 
+                isAnimating = false; 
+                // Limpa o transform inline para o CSS do hover funcionar
+                mainDirName.style.transform = "";
+                mainBrandName.style.transform = "";
+            }, 600);
         }, 500); 
     }
 
@@ -137,7 +134,6 @@ document.addEventListener("DOMContentLoaded", () => {
     updateHomeVideo(0);
     startAutoPlay(); 
 
-    // ... (Player Modal mantém-se igual) ...
     const videoModal = document.getElementById("video-modal");
     const videoModalWrapper = document.getElementById("video-modal-wrapper");
     const videoModalClose = document.getElementById("video-modal-close");

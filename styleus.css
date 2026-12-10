@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Harmattan:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap');
 
 * {
     margin: 0;
@@ -89,7 +90,7 @@ html, body {
 }
 
 .us-title {
-    font-family: 'Noto Sans', sans-serif !important;
+    font-family: 'DM Sans', sans-serif !important;
     font-size: clamp(4rem, 10vw, 10rem);
     font-weight: 560;
     line-height: 0.9;
@@ -116,7 +117,7 @@ html, body {
 }
 
 .us-tagline {
-    font-family: 'Harmattan', sans-serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: 32px;
     margin-top: 10px;
     color: #bb0000;
@@ -182,7 +183,7 @@ html, body {
 }
 
 .copyright {
-    font-family: 'General Sans', sans-serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: 12px;
     opacity: 0.8;
     color: #bb0000;

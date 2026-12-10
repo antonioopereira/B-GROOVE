@@ -1,7 +1,5 @@
 @import url('https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Harmattan:wght@400;500;600;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap');
 
 * {
     margin: 0;
@@ -15,13 +13,13 @@ html, body {
     overflow: hidden;
     background-color: #000;
     font-family: 'General Sans', sans-serif; 
-    color: #eae9dc; /* Bege */
+    color: #eae9dc;
     user-select: none;
     overscroll-behavior: none;
 }
 
 /* ==========================================================================
-   REFORÇO DO BOTÃO HAMBÚRGUER
+   TOP BAR
    ========================================================================== */
 .top-bar {
     position: fixed; top: 0; left: 0; width: 100%; padding: 30px 40px;
@@ -41,7 +39,7 @@ html, body {
     pointer-events: auto;
     font-family: 'General Sans', sans-serif; 
     color: #eae9dc; text-decoration: none; 
-    font-size: 16px; font-weight: 400; letter-spacing: 0.5px; text-transform: uppercase;
+    font-size: 16px; font-weight: 400; letter-spacing: 0.5px; text-transform: lowercase;
     opacity: 0.8; transition: opacity 0.3s ease;
 }
 .about-link:hover { opacity: 1; }
@@ -60,22 +58,27 @@ html, body {
    SETAS DE NAVEGAÇÃO
    ========================================================================== */
 .nav-arrow { 
-    position: absolute; top: 50%; transform: translateY(-50%); background: none; border: none; color: #eae9dc; 
-    cursor: pointer; padding: 20px; z-index: 100; opacity: 0.7; transition: opacity 0.3s ease, transform 0.3s ease; 
+    position: absolute; top: 50%; transform: translateY(-50%); 
+    background: none; border: none; color: #eae9dc; 
+    cursor: pointer; padding: 0; z-index: 100; opacity: 0.7; 
+    transition: opacity 0.3s ease, transform 0.3s ease, color 0.3s ease; 
 }
-.nav-arrow:hover { opacity: 1; transform: translateY(-50%) scale(1.1); }
+.nav-arrow:hover { 
+    opacity: 1; 
+    transform: translateY(-50%) scale(1.05); 
+    color: #ffffff;
+}
 .left-arrow { left: 40px; }
 .right-arrow { right: 40px; }
 
 /* ==========================================================================
-   TEXTOS (Callouts e Informação Central)
+   TEXTOS E TÍTULOS
    ========================================================================== */
 .side-callout { 
     position: fixed; top: 50%; transform: translateY(-50%); 
     font-family: 'General Sans', sans-serif; font-size: 18px; color: #eae9dc; 
     z-index: 10; pointer-events: none; 
 }
-.side-callout.left { left: 15vw; }
 .side-callout.right { right: 15vw; }
 
 .video-info-center { 
@@ -85,44 +88,59 @@ html, body {
     cursor: pointer; pointer-events: auto; 
 }
 
-.video-info-center .dir-name { 
-    font-family: 'General Sans', sans-serif; 
-    font-size: clamp(1.5rem, 2.2vw, 2.2rem);
-    font-weight: 400; line-height: 1.1; margin-bottom: 4px; 
-    opacity: 0.95; transition: opacity 0.3s ease;
-}
-
+/* MARCA (Título Principal) */
 .video-info-center .brand-name { 
-    font-family: 'Noto Sans', sans-serif !important; 
-    font-size: clamp(2.0rem, 5vw, 6rem); 
-    font-weight: 560; line-height: 0.9; 
-    transition: opacity 0.3s ease;
+    font-family: 'DM Sans', sans-serif; 
+    font-size: clamp(3.5rem, 7vw, 6rem); 
+    font-weight: 400; line-height: 1; letter-spacing: 0.03em; 
+    margin-bottom: 10px;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), color 0.3s ease, opacity 0.3s ease;
+    transform-origin: center center;
 }
 
-.video-info-center:hover .dir-name,
-.video-info-center:hover .brand-name { opacity: 0.7; }
+/* DIRETOR (Subtítulo) */
+.video-info-center .dir-name { 
+    font-family: 'DM Sans', sans-serif; 
+    font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+    font-weight: 400; line-height: 1.1;
+    opacity: 0.7; 
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), color 0.3s ease, opacity 0.3s ease;
+    transform-origin: center center;
+}
+
+/* EFEITO HOVER: Cresce e fica branco */
+.video-info-center:hover .brand-name { 
+    transform: scale(1.05); 
+    color: #ffffff; 
+    opacity: 1;
+}
+
+.video-info-center:hover .dir-name { 
+    transform: scale(1.05); 
+    color: #ffffff; 
+    opacity: 1;
+}
 
 /* ==========================================================================
    FOOTER
    ========================================================================== */
 .site-footer { 
-    position: fixed; bottom: 30px; left: 0; width: 100%; padding: 0 40px; 
-    display: flex; justify-content: space-between; align-items: flex-end; 
+    position: fixed; bottom: 30px; left: 0; width: 100%; 
+    display: flex; justify-content: center; align-items: center; 
     z-index: 100; pointer-events: none; 
 }
-.footer-left { display: flex; align-items: flex-end; gap: 15px; pointer-events: auto; }
+.footer-left { display: flex; align-items: center; pointer-events: auto; }
 .footer-left .text { 
     font-family: 'General Sans', sans-serif; font-size: 12px; line-height: 1.1; text-transform: lowercase; 
-    letter-spacing: 0.2px; margin-bottom: 2px; color: #eae9dc; 
+    letter-spacing: 0.5px; color: #eae9dc; 
 }
-.red-line { width: 60px; height: 1.5px; background-color: #eae9dc; margin-bottom: 10px; }
-.footer-right { pointer-events: auto; }
-.copyright { font-family: 'General Sans', sans-serif; font-size: 12px; opacity: 0.8; color: #eae9dc; }
 
 /* ==========================================================================
    PLAYER FULLSCREEN (MODAL)
    ========================================================================== */
-.video-click-overlay { position: fixed; inset: 0; z-index: 5; cursor: pointer; }
+.video-click-overlay { 
+    position: fixed; inset: 0; z-index: 5; cursor: pointer; 
+}
 
 .video-modal {
     position: fixed; inset: 0; background: #000; z-index: 999999;
@@ -137,6 +155,10 @@ html, body {
     position: absolute; top: 30px; right: 40px;
     background: transparent; border: none; color: #eae9dc;
     cursor: pointer; z-index: 1000000; opacity: 0.7;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease, color 0.3s ease;
 }
-.video-modal-close:hover { opacity: 1; transform: rotate(90deg); }
+.video-modal-close:hover { 
+    opacity: 1; 
+    transform: rotate(90deg); 
+    color: #ffffff;
+}

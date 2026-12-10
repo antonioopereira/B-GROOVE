@@ -6,7 +6,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const directorNames = {
         "andre-chitas": "André Chitas",
         "goncalo-xz": "Gonçalo Xz",
-        "ines-monteiro": "Inês Monteiro",
         "francisco-ramalho": "Francisco Ramalho"
     };
 
@@ -35,14 +34,8 @@ document.addEventListener("DOMContentLoaded", () => {
         { id: "1231970301", brand: "SlowJ", title: "Champions-League", director: "goncalo-xz", Thumb: "images/goncalo-xz/imagem-b.webp" },
         { id: "1229158772", brand: "Mizzy Miles", title: "Fim do Nada", director: "goncalo-xz", Thumb: "images/goncalo-xz/imagem-15.webp" },
         { id: "1220835706", brand: "SlowJ", title: "Where u @", director: "goncalo-xz", Thumb: "images/goncalo-xz/imagem-18.webp" },
-        { id: "1220831743", brand: "Project x", title: "Ghuettop", director: "goncalo-xz", Thumb: "images/goncalo-xz/imagem-16.webp" },
+        { id: "1220831743", brand: "Guettop", title: "Ghuettop", director: "goncalo-xz", Thumb: "images/goncalo-xz/imagem-16.webp" },
         { id: "1231970990", brand: "Raissa", title: "Pensas em Mim", director: "goncalo-xz", Thumb: "images/goncalo-xz/imagem-c.webp" },
-        { id: "1228567548", brand: "Mar", title: "Sem Carta", director: "ines-monteiro", Thumb: "images/ines-monteiro/imagem-24.webp" },
-        { id: "1229123992", brand: "Mar", title: "Old Money", director: "ines-monteiro", Thumb: "images/ines-monteiro/imagem-20.webp" },
-        { id: "1229125856", brand: "Kasha feat. Mar", title: "Livro Aberto", director: "ines-monteiro", Thumb: "images/ines-monteiro/imagem-22.webp" },
-        { id: "1229127014", brand: "Mar", title: "Graduada", director: "ines-monteiro", Thumb: "images/ines-monteiro/imagem-21.webp" },
-        { id: "1229127593", brand: "Mar", title: "Old Money", director: "ines-monteiro", Thumb: "images/ines-monteiro/imagem-23.webp" },
-        { id: "1229129641", brand: "Mar", title: "Atira-te a Mim", director: "ines-monteiro", Thumb: "images/ines-monteiro/imagem-19.webp" },
         { id: "1242961944", brand: "Memento Mori", title: "", director: "francisco-ramalho" },
         { id: "1242930562", brand: "Silly", title: "", director: "francisco-ramalho" },
         { id: "1242942830", brand: "Plutónio", title: "", director: "francisco-ramalho" },
@@ -195,7 +188,8 @@ document.addEventListener("DOMContentLoaded", () => {
         const video = currentDirectorVideos[index];
         const dirName = directorNames[video.director] || video.director;
         
-        mainDirName.innerHTML = `Dir.<br>${dirName}`;
+        // AQUI: Removido o <br> e colocado apenas o nome
+        mainDirName.innerText = dirName;
         mainBrandName.innerText = video.brand;
 
         if (activeIframe) activeIframe.remove();
@@ -239,7 +233,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // ==========================================
-    // LÓGICA DO CARROSSEL (FLUIDEZ E CAMINHO CURTO)
+    // LÓGICA DO CARROSSEL
     // ==========================================
     let carouselCurrentScroll = 0;
     let carouselTargetScroll = 0;

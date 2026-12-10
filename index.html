@@ -14,17 +14,17 @@
 </head>
 <body>
 
-    <!-- MENU GLOBAL (Top Bar com Hambúrguer) -->
+    <!-- MENU GLOBAL (Top Bar com Hambúrguer de 3 linhas) -->
     <header class="top-bar">
         <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-                <line x1="3" y1="12" x2="21" y2="12"></line>
                 <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
                 <line x1="3" y1="18" x2="21" y2="18"></line>
             </svg>
         </button>
 
-        <a href="us.html" class="about-link">ABOUT</a>
+        <a href="us.html" class="about-link">about</a>
     </header>
 
     <!-- Overlay do Menu -->
@@ -55,38 +55,33 @@
     <!-- CAMADA DE CLIQUE NO FUNDO -->
     <div class="video-click-overlay" id="video-click-overlay"></div>
 
-    <!-- Setas de Navegação do Vídeo -->
+    <!-- Setas de Navegação do Vídeo (COM CÍRCULO) -->
     <button class="nav-arrow left-arrow" id="prev-btn">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="15 18 9 12 15 6"></polyline>
+        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="30" cy="30" r="28"></circle>
+            <line x1="38" y1="30" x2="22" y2="30"></line>
+            <polyline points="30 22 22 30 30 38"></polyline>
         </svg>
     </button>
     
     <button class="nav-arrow right-arrow" id="next-btn">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="9 18 15 12 9 6"></polyline>
+        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="30" cy="30" r="28"></circle>
+            <line x1="22" y1="30" x2="38" y2="30"></line>
+            <polyline points="30 22 38 30 30 38"></polyline>
         </svg>
     </button>
 
-    <!-- Callouts Laterais -->
-    <div class="side-callout left">Living is dangerous,</div>
-    <div class="side-callout right">call a friend.</div>
-
-    <!-- Informação Central (Clicável) -->
+    <!-- Informação Central -->
     <div class="video-info-center" id="video-info-center">
-        <div class="dir-name" id="main-dir-name"><br>André Chitas</div>
-        <div class="brand-name" id="main-brand-name">Cobasi</div>
-        
+        <div class="brand-name" id="main-brand-name">Mizzy Miles feat. Slow J</div>
+        <div class="dir-name" id="main-dir-name">Gonçalo Xz</div>
     </div>
 
-    <!-- Footer -->
+    <!-- Footer (Centralizado) -->
     <footer class="site-footer">
         <div class="footer-left">
-            <div class="text">creative<br>production<br>house.</div>
-            <div class="red-line"></div>
-        </div>
-        <div class="footer-right">
-            <span class="copyright">all rights reserved ©</span>
+            <div class="text">creative production house.</div>
         </div>
     </footer>
 
