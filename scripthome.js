@@ -65,7 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
         clearInterval(autoPlayTimer); 
         autoPlayTimer = setInterval(() => {
             if (!isAnimating) updateHomeVideo(currentVideoIndex + 1);
-        }, 5000); 
+        }, 10000); 
     }
 
     function updateHomeVideo(index) {
