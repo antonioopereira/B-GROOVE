@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
     async function fetchVideos() {
         try {
-            const response = await fetch('/content/videos.json');
+            const response = await fetch('./content/videos.json');
             if (!response.ok) throw new Error("Ficheiro JSON não encontrado");
             
             const data = await response.json();
